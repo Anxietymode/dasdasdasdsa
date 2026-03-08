@@ -7,7 +7,7 @@ canvas.height = window.innerHeight;
 
 const particles = [];
 const heartPoints = [];
-const codes = ["0", "1", "love", "Anya", "{ }", "8", "March", "</>", "heart", "if()", "const"];
+const codes = ["0", "1", "love", "Mama", "{ }", "8", "March", "</>", "heart", "if()", "const"];
 
 // Математика формы сердца
 function getHeartPoint(t) {
