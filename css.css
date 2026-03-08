@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #1a0a1a;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+canvas {
+    display: block;
+}
+
+#message {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #ff4d88;
+    font-size: clamp(2rem, 8vw, 4rem); /* Адаптивный размер шрифта */
+    text-shadow: 0 0 20px rgba(255, 77, 136, 0.8);
+    pointer-events: none;
+    text-align: center;
+    opacity: 0;
+    transition: opacity 2s ease-in;
+    z-index: 10;
+    animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.05); }
+}
